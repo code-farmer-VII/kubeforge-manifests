@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+}
+
+:root {
+  --bg-canvas: #080d17;
+  --bg-surface: #0e1525;
+  --bg-elevated: #141d31;
+  --bg-code: #0a101d;
+  --border-subtle: #1f2b42;
+  --border-strong: #2c3c5a;
+  --text-primary: #edf2f9;
+  --text-secondary: #9aaac2;
+  --text-muted: #6f809b;
+  --accent: #3b82f6;
+  --accent-strong: #2563eb;
+  --k8s-blue: #326ce5;
+  --status-ok: #10b981;
+  --status-warn: #f59e0b;
+  --status-err: #f43f5e;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: -0.005em;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family:
+      "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+      monospace;
+    font-variant-ligatures: none;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.015em;
+  }
+}
+
+/* Subtle custom scrollbars matching the dark workbench aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #24324c;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334668;
+}
